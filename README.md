@@ -54,7 +54,7 @@ Visualize the demodulated signal.
 9. Compare Signals 
 Compare the original modulating signal with the demodulated signal. 
 PROCEDURE 
- Refer Algorithms and write code for the experiment. 
+ Refer Algorithms and write code for the experiment
  Open SCILAB in System 
  Type your code in New Editor 
  Save the file 
