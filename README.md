@@ -59,12 +59,20 @@ PROCEDURE
  Type your code in New Editor 
  Save the file 
 # TABULATION
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-30 at 1 19 06 PM" src="https://github.com/user-attachments/assets/81232250-daec-424d-a00e-cd06f1c555a0" />
+
 
 # CALCULATION
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-30 at 1 19 59 PM" src="https://github.com/user-attachments/assets/6728bfc3-8e83-4aa9-b619-f6a9c19cb6a6" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-30 at 1 20 32 PM" src="https://github.com/user-attachments/assets/c468c4f0-2b21-48cc-8386-01598cd091dc" />
+
+
 
 # MODEL GRAPH 
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-30 at 1 21 29 PM" src="https://github.com/user-attachments/assets/ee14cd91-da40-4a00-9183-56949933d733" />
+
 
 # RESULT
-
+Thus the Amplitude modulated (AM) using scilab was successfully generated.
 
 
